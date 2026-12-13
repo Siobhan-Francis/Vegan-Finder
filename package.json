@@ -1,0 +1,10 @@
+{
+  "name": "vegan-finder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plnty: find fully vegan spots, places with vegan options and vegan-friendly stores near you.",
+  "scripts": {
+    "start": "npx --yes serve -l 8080 ."
+  },
+  "license": "UNLICENSED"
+}
